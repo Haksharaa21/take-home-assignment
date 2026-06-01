@@ -1,0 +1,13 @@
+.container {
+  padding: 20px;
+}
+
+.movie-grid {
+  display: grid;
+  gap: 10px;
+}
+
+button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
